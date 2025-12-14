@@ -1,0 +1,19 @@
+DEPOSIT: $1000.0 | Result: None
+WITHDRAW: $200.0 | Result: None
+CHECK BALANCE | Result: Current Balance = 800.0
+DEPOSIT: $2000.0 | Result: None
+DEPOSIT: $2000.0 | Result: None
+WITHDRAW: $300.0 | Result: None
+CHECK BALANCE | Result: Current Balance = $1700.0
+Name: shivi |DEPOSIT: $2000.0 | Result: None
+Name: shivi |WITHDRAW: $200.0 | Result: None
+Name: shivi |CHECK BALANCE | Result: Current Balance = $1800.0
+Name: Ruhi |DEPOSIT: $2000.0 | Result: Deposited amount: $2000.0. Current Balance = $2000.0
+Name: Ruhi |WITHDRAW: $400.0 | Result: Withdrew amount: $400.0. Current Balance = $1600.0
+Name: Ruhi |DEPOSIT: $200.0 | Result: Deposited amount: $200.0. Current Balance = $1800.0
+Name: Ruhi |WITHDRAW: $1500.0 | Result: Withdrew amount: $1500.0. Current Balance = $300.0
+Name: Ruhi |CHECK BALANCE | Result: Current Balance = $300.0
+Name: ani |DEPOSIT: $1000.0 | Result: Deposited amount: $1000.0. Current Balance = $1000.0
+Name: ani |WITHDRAW: $200.0 | Result: Withdrew amount: $200.0. Current Balance = $800.0
+Name: ani |CHECK BALANCE | Result: Current Balance = $800.0
+Name: avi |DEPOSIT: $2000.0 | Result: Deposited amount: $2000.0. Current Balance = $2000.0
